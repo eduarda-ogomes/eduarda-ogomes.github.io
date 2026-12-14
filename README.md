@@ -1,4 +1,4 @@
-# 🎈 Portfólio Quest — Maria Eduarda Gomes
+# 🎈 Portfólio — Maria Eduarda Gomes
 
 Portfólio pessoal gamificado em HTML, CSS e JavaScript puro (arquivo único: `index.html`), publicado via GitHub Pages.
 
